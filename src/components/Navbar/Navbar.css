@@ -1,0 +1,12 @@
+.navbar { position: fixed; inset: 0 0 auto 0; z-index: 50; background: rgba(20,20,20,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.navbar__progress { position: absolute; top: 0; left: 0; height: 2px; background: var(--orange); transition: width .1s linear; }
+.navbar__inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px; }
+.navbar__links { display: flex; gap: 32px; }
+.navbar__links a { color: var(--text); font-weight: 500; font-size: 15px; transition: color .2s; }
+.navbar__links a:hover { color: var(--orange); }
+.navbar__cta { height: 40px; font-size: 14px; }
+.navbar__burger { display: none; background: none; border: 0; color: var(--cream); cursor: pointer; padding: 6px; }
+.navbar__mobile { display: flex; flex-direction: column; gap: 4px; padding: 12px 24px 24px; border-top: 1px solid var(--line); background: var(--bg); }
+.navbar__mobile a:not(.btn) { padding: 14px 0; font-weight: 500; border-bottom: 1px solid var(--line); }
+.navbar__mobile .btn { margin-top: 16px; }
+@media (max-width: 900px) { .navbar__links, .navbar__cta { display: none; } .navbar__burger { display: block; } }

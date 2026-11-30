@@ -1,0 +1,23 @@
+.cta { background: radial-gradient(ellipse 50% 60% at 50% 45%, rgba(110,45,28,.5), transparent 70%), radial-gradient(ellipse 30% 40% at 100% 90%, rgba(232,128,31,.16), transparent 70%), #1a1a1a; }
+.cta__inner { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px; }
+.cta .h2 { max-width: 780px; font-size: clamp(2.2rem, 4.8vw, 3.5rem); }
+.cta__text { max-width: 600px; font-size: 18px; color: var(--muted); }
+.cta__btn { height: 68px; padding: 0 40px; font-size: 17px; margin-top: 8px; }
+.cta__meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 40px; font-size: 14px; color: var(--muted); }
+.cta__meta span { display: inline-flex; align-items: center; gap: 8px; }
+.cta__meta svg { color: var(--orange); }
+
+.con__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+.con__info { display: grid; gap: 24px; padding-right: 32px; }
+.con__lead { font-size: 18px; color: var(--muted); max-width: 440px; }
+.con__datos { display: grid; gap: 14px; font-size: 14px; color: var(--muted); }
+.con__datos b { color: var(--cream); font-weight: 600; }
+.con__form { display: flex; flex-direction: column; gap: 20px; padding: 32px; border: 1px solid var(--line); background: var(--bg); }
+.con__form label { display: flex; flex-direction: column; gap: 10px; font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.con__form input, .con__form textarea { font-size: 16px; letter-spacing: 0; text-transform: none; font-weight: 400; color: var(--cream); background: var(--bg-deep); border: 1px solid var(--line); padding: 14px 16px; width: 100%; resize: vertical; }
+.con__form input { height: 54px; }
+.con__form input::placeholder, .con__form textarea::placeholder { color: var(--dim); }
+.con__form input:focus, .con__form textarea:focus { outline: 0; border-color: var(--orange); }
+.con__submit { height: 50px; width: 100%; }
+.con__form small { text-align: center; font-size: 12px; color: var(--dim); }
+@media (max-width: 860px) { .con__grid { grid-template-columns: 1fr; gap: 48px; } .con__info { padding-right: 0; } }
