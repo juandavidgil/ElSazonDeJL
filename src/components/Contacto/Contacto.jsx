@@ -8,7 +8,7 @@ export default function Contacto() {
   const cambiar = (e) => setF({ ...f, [e.target.name]: e.target.value })
   const enviar = (e) => {
     e.preventDefault()
-    window.open(wa(`Hola, soy ${f.nombre} (${f.contacto}). Consulta para ${NOMBRE}: ${f.mensaje}`), '_blank', 'noopener')
+    window.open(wa(`Hola, soy ${f.nombre}.${f.mensaje}`), '_blank', 'noopener')
   }
 
   return (
@@ -48,7 +48,7 @@ export default function Contacto() {
               <input name="contacto" value={f.contacto} onChange={cambiar} placeholder="300 000 0000" required />
             </label>
             <label>¿Qué necesitas?
-              <textarea name="mensaje" rows="5" value={f.mensaje} onChange={cambiar} placeholder="Ej: quiero una picada para 10 personas el sábado." required />
+              <textarea name="mensaje" rows="5" value={f.mensaje} onChange={cambiar} placeholder="Ej: quiero pechugas rellenas listas para calentar por favor" required />
             </label>
             <button type="submit" className="btn btn--primary con__submit"><Send size={16} /> Enviar consulta</button>
             <small>Usamos tus datos solo para responderte.</small>

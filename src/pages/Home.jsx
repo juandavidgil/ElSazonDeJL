@@ -14,7 +14,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <Especialidades />
+     {/*    <Especialidades /> */}
         <Menu />
         <Nosotros />
         <Galeria />

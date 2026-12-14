@@ -1,12 +1,162 @@
-.navbar { position: fixed; inset: 0 0 auto 0; z-index: 50; background: rgba(20,20,20,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-.navbar__progress { position: absolute; top: 0; left: 0; height: 2px; background: var(--orange); transition: width .1s linear; }
-.navbar__inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px; }
-.navbar__links { display: flex; gap: 32px; }
-.navbar__links a { color: var(--text); font-weight: 500; font-size: 15px; transition: color .2s; }
-.navbar__links a:hover { color: var(--orange); }
-.navbar__cta { height: 40px; font-size: 14px; }
-.navbar__burger { display: none; background: none; border: 0; color: var(--cream); cursor: pointer; padding: 6px; }
-.navbar__mobile { display: flex; flex-direction: column; gap: 4px; padding: 12px 24px 24px; border-top: 1px solid var(--line); background: var(--bg); }
-.navbar__mobile a:not(.btn) { padding: 14px 0; font-weight: 500; border-bottom: 1px solid var(--line); }
-.navbar__mobile .btn { margin-top: 16px; }
-@media (max-width: 900px) { .navbar__links, .navbar__cta { display: none; } .navbar__burger { display: block; } }
+
+.navbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  background: rgba(20, 20, 20, .94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.navbar__progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: var(--orange);
+  transition: width .1s linear;
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 82px;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logo__image-container {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--orange);
+}
+
+.logo__image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.logo__text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.logo__text strong {
+  color: var(--cream);
+  font-size: 15px;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.logo__text small {
+  color: var(--orange);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+/* NAVEGACIÓN */
+.navbar__links {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar__links a {
+  color: var(--text);
+  font-weight: 500;
+  font-size: 15px;
+  transition: color .2s;
+}
+
+.navbar__links a:hover {
+  color: var(--orange);
+}
+
+.navbar__cta {
+  height: 40px;
+  font-size: 14px;
+}
+
+.navbar__burger {
+  display: none;
+  background: none;
+  border: 0;
+  color: var(--cream);
+  cursor: pointer;
+  padding: 6px;
+}
+
+.navbar__mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 24px 24px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.navbar__mobile a:not(.btn) {
+  padding: 14px 0;
+  font-weight: 500;
+  border-bottom: 1px solid var(--line);
+}
+
+.navbar__mobile .btn {
+  margin-top: 16px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .navbar__links,
+  .navbar__cta {
+    display: none;
+  }
+
+  .navbar__burger {
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar__inner {
+    height: 72px;
+  }
+
+  .logo__image-container {
+    width: 48px;
+    height: 48px;
+  }
+
+  .logo__text strong {
+    font-size: 13px;
+  }
+
+  .logo__text small {
+    font-size: 10px;
+  }
+}
+
+/* CARRITO */
+.navbar__actions { display: flex; align-items: center; gap: 12px; }
+.navbar__cart { position: relative; display: grid; place-items: center; width: 44px; height: 40px; background: transparent; border: 1px solid var(--line); color: var(--cream); cursor: pointer; transition: border-color .2s, color .2s; }
+.navbar__cart:hover { border-color: var(--orange); color: var(--orange); }
+.navbar__badge { position: absolute; top: -8px; right: -8px; min-width: 20px; height: 20px; padding: 0 5px; display: grid; place-items: center; background: var(--orange); color: #1a1208; font-size: 12px; font-weight: 700; border-radius: 999px; }
+@media (max-width: 900px) { .navbar__actions { margin-left: auto; } }

@@ -30,7 +30,7 @@ export default function Footer() {
             <li><MapPin size={16} /><span>{UBICACION}</span></li>
           </ul>
         </div>
-
+{/* 
         <div>
           <h4>Síguenos</h4>
           <div className="footer__social">
@@ -38,11 +38,11 @@ export default function Footer() {
             <a href="https://facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={18} /></a>
             <a href={WA_PEDIDO} target="_blank" rel="noreferrer" aria-label="WhatsApp"><MessageCircle size={18} /></a>
           </div>
-        </div>
+        </div> */}
       </div>
 
       <div className="container footer__bar">
-        <span>© 2026 JL: El Sazón de JL. Todos los derechos reservados.</span>
+        <span>© 2026 JL: El Sazón de JL. Todos los derechos reservados. || Desarrollado por ApexScale</span>
         <span>Hecho a fuego lento · Colombia</span>
       </div>
 
