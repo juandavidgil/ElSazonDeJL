@@ -38,7 +38,7 @@ export default function Hero() {
           </p>
 
           <h1>
-            JL: <em>El Sazón</em> de JL
+            <em>El Sazón</em> de JL
           </h1>
 
           <p className="hero__lead">
