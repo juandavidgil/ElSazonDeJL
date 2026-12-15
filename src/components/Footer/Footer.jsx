@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="footer__brand">
           <div className="logo">
             <span className="logo__mark">JL</span>
-            <span className="logo__text"><strong>JL: EL SAZÓN DE JL</strong><small>Carnes al barril</small></span>
+            <span className="logo__text"><strong>EL SAZÓN DE JL</strong><small>Carnes al barril</small></span>
           </div>
           <p>El auténtico sabor del barril llega hasta tu puerta.</p>
         </div>
@@ -42,7 +42,7 @@ export default function Footer() {
       </div>
 
       <div className="container footer__bar">
-        <span>© 2026 JL: El Sazón de JL. Todos los derechos reservados. || Desarrollado por ApexScale</span>
+        <span>© 2026 El Sazón de JL. Todos los derechos reservados. || Desarrollado por ApexScale</span>
         <span>Hecho a fuego lento · Colombia</span>
       </div>
 

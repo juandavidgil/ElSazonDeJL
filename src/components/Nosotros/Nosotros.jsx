@@ -41,7 +41,7 @@ export default function Nosotros() {
           <div className="historia__text">
             <p className="eyebrow">Nuestra historia</p>
             <h2 className="h2">Nuestra pasión se cocina a fuego lento.</h2>
-            <p className="historia__lead">En JL: El Sazón de JL creemos que una buena comida reúne a las personas. Por eso, cada preparación combina pasión por el fuego, adobos especiales y el auténtico sabor de las carnes al barril.</p>
+            <p className="historia__lead">En El Sazón de JL creemos que una buena comida reúne a las personas. Por eso, cada preparación combina pasión por el fuego, adobos especiales y el auténtico sabor de las carnes al barril.</p>
             <p className="historia__p">No hay prisas: el barril marca el ritmo. Mientras el humo trabaja, nosotros cuidamos el punto exacto de cada corte para que llegue a tu mesa jugoso, caliente y con ese aroma que se queda en la memoria.</p>
             <ul className="historia__tags">
               <li><Timer size={16} />Cocción lenta</li>

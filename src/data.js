@@ -44,7 +44,7 @@ import pechuga_11 from './assets/pechuga (11).jpeg'
 import pechuga_12 from './assets/pechuga (12).jpeg'
 
 
-export const NOMBRE = 'JL: El Sazón de JL'
+export const NOMBRE = 'El Sazón de JL'
 export const TELEFONO = '573172100422'
 export const TELEFONO_VISIBLE = '+57 317 2100422'
 export const EMAIL = 'pedidos@elsazondejl.com'
